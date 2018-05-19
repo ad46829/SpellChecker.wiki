@@ -26,6 +26,12 @@ Following are the ways of using SpellChecker -
 	</repositories>`
     
     Add the SpellChecker dependency
+
+       `<dependency>
+			<groupId>com.jsc.spellchecker</groupId>
+			<artifactId>SpellChecker</artifactId>
+			<version>2.1</version>
+        </dependency>`
        
 
 Thats it, you are done importing the API into your project.
