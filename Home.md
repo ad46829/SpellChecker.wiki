@@ -15,7 +15,7 @@ Following are the ways of using SpellChecker -
 * Use -cp 'path to .jar file' option to compile and execute you code.
 * Add a Maven dependency as :
    
-     Add Repository Tag just below the defined properties
+    *  Add Repository Tag just below the defined properties
         <repositories>
 		<repository>
 		    <id>ad46829</id>
@@ -24,7 +24,7 @@ Following are the ways of using SpellChecker -
 		</repository>
         </repositories>
     
-      Add the SpellChecker dependency
+     *  Add the SpellChecker dependency
          <dependency>
 	     <groupId>com.jsc.spellchecker</groupId>
 	     <artifactId>SpellChecker</artifactId>
