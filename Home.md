@@ -16,13 +16,13 @@ Following are the ways of using SpellChecker -
 * Add a Maven dependency as :
    
     Add Repository Tag just below the defined properties 
-     **<repositories>**
-		**<repository>**
-			**<id>ad46829</id>**
-			**<name>SpellChecker</name>**
-			**<url>https://github.com/ad46829/SpellChecker/raw/master</url>**
-		**</repository>**
-	**</repositories>**
+     ### <repositories>
+### 		<repository>
+### 			<id>ad46829</id>
+### 			<name>SpellChecker</name>
+### 			<url>https://github.com/ad46829/SpellChecker/raw/master</url>
+### 		</repository>
+### 	</repositories>
     
     Add the SpellChecker dependency
         **<dependency>**
