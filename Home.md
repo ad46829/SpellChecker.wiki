@@ -4,15 +4,16 @@ SpellChecker is a stand-alone API, capable of operating on a block of word that 
 
 A SpellChecker carries out the following processes:
 * _It scans the text and extracts the words contained in it._
-* _It then compares each word with a known list of correctly spelled words (i.e. a dictionary)._
+* _It then compares each word with a known list of correctly spelled words (i.e. a dictionary).
+* _Returns List of suggested words incase word entered is incorrect._
 
 SpellChecker is highly optimized for faster and improved results and is completely written in JavaSE.
 
 Following are the ways of using SpellChecker -
 
-Import SpellChecker-2.1.jar in you Projects Build Path.
-Use -cp 'path to .jar file' option to compile and execute you code.
-Add a Maven dependency as :
+* Import SpellChecker-2.1.jar in you Projects Build Path.
+* Use -cp 'path to .jar file' option to compile and execute you code.
+* Add a Maven dependency as :
    
      Add Repository Tag just below the defined properties
         <repositories>
