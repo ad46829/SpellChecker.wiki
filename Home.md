@@ -4,7 +4,7 @@ SpellChecker is a stand-alone API, capable of operating on a block of word that 
 
 A SpellChecker carries out the following processes:
 * _It scans the text and extracts the words contained in it._
-* _It then compares each word with a known list of correctly spelled words (i.e. a dictionary).
+* _It then compares each word with a known list of correctly spelled words (i.e. a dictionary)._
 * _Returns List of suggested words incase word entered is incorrect._
 
 SpellChecker is highly optimized for faster and improved results and is completely written in JavaSE.
