@@ -16,20 +16,16 @@ Following are the ways of using SpellChecker -
 * Add a Maven dependency as :
    
     Add Repository Tag just below the defined properties
-       _	_<repositories>__
-		__<repository>__
-			__<id>ad46829</id>__
-			__<name>SpellChecker</name>__
-			__<url>https://github.com/ad46829/SpellChecker/raw/master</url>__
-		__</repository>__
-	__</repositories>__
+       `<repositories>
+		<repository>
+			<id>ad46829</id>
+			<name>SpellChecker</name>
+			<url>https://github.com/ad46829/SpellChecker/raw/master</url>
+		</repository>
+	</repositories>`
     
-     Add the SpellChecker dependency
-       __<dependency>__
-	    __<groupId>com.jsc.spellchecker</groupId>__
-	    __<artifactId>SpellChecker</artifactId>__
-	    __<version>2.1</version>__
-       __</dependency>__
+    Add the SpellChecker dependency
+       
 
 Thats it, you are done importing the API into your project.
 
