@@ -16,7 +16,8 @@ Following are the ways of using SpellChecker -
 * Add a Maven dependency as :
    
     Add Repository Tag just below the defined properties
-       `<repositories>
+       
+        `<repositories>
 		<repository>
 			<id>ad46829</id>
 			<name>SpellChecker</name>
