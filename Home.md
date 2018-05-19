@@ -17,6 +17,7 @@ Following are the ways of using SpellChecker -
    
     Add Repository Tag just below the defined properties 
         `
+
       </repositories>
              <repository>
 		<id>ad46829</id>
