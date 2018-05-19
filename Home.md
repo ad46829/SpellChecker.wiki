@@ -17,13 +17,11 @@ Following are the ways of using SpellChecker -
    
     Add Repository Tag just below the defined properties
        
-        `<repositories>
-		<repository>
+        `<repository>
 			<id>ad46829</id>
 			<name>SpellChecker</name>
 			<url>https://github.com/ad46829/SpellChecker/raw/master</url>
-		</repository>
-	</repositories>`
+	</repository>`
     
     Add the SpellChecker dependency
 
