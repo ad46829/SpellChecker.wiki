@@ -15,13 +15,16 @@ Following are the ways of using SpellChecker -
 * Use -cp 'path to .jar file' option to compile and execute you code.
 * Add a Maven dependency as :
    
-    Add Repository Tag just below the defined properties
-       
-        `<repository>
-			<id>ad46829</id>
-			<name>SpellChecker</name>
-			<url>https://github.com/ad46829/SpellChecker/raw/master</url>
-	</repository>`
+    Add Repository Tag just below the defined properties 
+        `
+      </repositories>
+             <repository>
+		<id>ad46829</id>
+		<name>SpellChecker</name>
+		<url>https://github.com/ad46829/SpellChecker/raw/master</url>
+	     </repository>
+     </repositories>
+`
     
     Add the SpellChecker dependency
 
